@@ -41,6 +41,7 @@ brew install josegonzalez/repo/<formula>
 
 ### External Projects
 
+- **actions-runner-vm** - GitHub Actions runner orchestrator for VM and container backends
 - **avahi-register** - Register services with Avahi/Bonjour for network discovery
 - **claude-worktree** - Manage git worktrees with Claude Code integration
 - **docker-run-export** - Export docker run flags to various formats
