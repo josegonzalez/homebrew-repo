@@ -105,6 +105,12 @@ The CI workflow:
 
 This tests the tap-based installation path (not local development) to ensure formulas work correctly for end users.
 
+The workflow also runs `brew style` on every formula and fails if there are any offenses. To run the same check locally:
+
+```bash
+brew style Formula/*.rb
+```
+
 ## Automatic Formula Updates
 
 External binary formulas (like `sm` and `claude-worktree`) are automatically checked for updates daily. When a new release is detected:

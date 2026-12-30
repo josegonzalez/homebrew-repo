@@ -7,6 +7,15 @@ on:
     branches: [main]
 
 jobs:
+  style:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Check formula style
+        run: brew style Formula/*.rb
+
   list-formulas:
     runs-on: ubuntu-latest
     outputs:

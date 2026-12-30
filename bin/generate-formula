@@ -48,7 +48,7 @@ fn-formula-version() {
 
 main() {
   declare desc="Generates a formula file for the given command"
-  declare version="0.0.2"
+  declare version="0.0.3"
   declare license="MIT License"
   declare COMMAND="${1?Missing command to generate help output for}" SHOW_SOURCE="${2:-false}"
   local COMMAND_FILE="/opt/homebrew/bin/${COMMAND}"
@@ -82,8 +82,8 @@ class $FORMULA < Formula
   desc "$DESCRIPTION"
   homepage "http://josediazgonzalez.com"
   url "https://raw.githubusercontent.com/josegonzalez/homebrew-repo/$COMMIT/bin/$BIN_NAME"
-  sha256 "$SHA256"
   version "$VERSION"
+  sha256 "$SHA256"
 
   def install
     bin.install "$BIN_NAME"
