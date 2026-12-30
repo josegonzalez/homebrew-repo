@@ -1,18 +1,18 @@
 class Safeclaw < Formula
   desc "Run Claude Code sessions in isolated Docker containers with a web dashboard"
   homepage "https://github.com/josegonzalez/safeclaw"
-  version "0.8.2"
+  version "0.8.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/josegonzalez/safeclaw/releases/download/v0.8.2/safeclaw_0.8.2_darwin_arm64.tar.gz"
-      sha256 "53665df9afe6671e77214cd5a1bfea00d7cdf8e693ba1c0d69c0d8d3bf659773"
+      url "https://github.com/josegonzalez/safeclaw/releases/download/v0.8.3/safeclaw_0.8.3_darwin_arm64.tar.gz"
+      sha256 "b342481580fc364d6abdb859ab019a12e3be081037d5552552112d4620e33f4f"
     end
 
     on_intel do
-      url "https://github.com/josegonzalez/safeclaw/releases/download/v0.8.2/safeclaw_0.8.2_darwin_amd64.tar.gz"
-      sha256 "96c95186788a05d91dacdc48e77ea8c0099dde031a60b2acead2650c4ce07d2b"
+      url "https://github.com/josegonzalez/safeclaw/releases/download/v0.8.3/safeclaw_0.8.3_darwin_amd64.tar.gz"
+      sha256 "c7ad7c1c48821cfc61259501361666fa425d2ce214cbb14685e23ef176468546"
     end
   end
 
