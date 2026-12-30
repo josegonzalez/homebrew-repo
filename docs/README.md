@@ -44,6 +44,7 @@ brew install josegonzalez/repo/<formula>
 - **actions-runner-vm** - GitHub Actions runner orchestrator for VM and container backends
 - **avahi-register** - Register services with Avahi/Bonjour for network discovery
 - **claude-worktree** - Manage git worktrees with Claude Code integration
+- **devcontainer-orbstack** - Run devcontainer.json environments in OrbStack Linux machines
 - **docker-run-export** - Export docker run flags to various formats
 - **minui-map-txt-creator** - Generate MinUI mapping files from FinalBurn Neo dat XML files
 - **sm** - Secret management tool (separate Go project)
