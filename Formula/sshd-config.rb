@@ -1,18 +1,18 @@
 class SshdConfig < Formula
   desc "CLI tool for manipulating SSH daemon configuration files"
   homepage "https://github.com/josegonzalez/sshd-config"
-  version "0.9.1"
+  version "0.11.0"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/josegonzalez/sshd-config/releases/download/v0.9.1/sshd-config_0.9.1_darwin_arm64.tgz"
-      sha256 "1e0b6f6d85f43a3a3c88a06d6d2cd2bee8bfd58bc79aa86f6c216524b533619b"
+      url "https://github.com/josegonzalez/sshd-config/releases/download/v0.11.0/sshd-config_0.11.0_darwin_arm64.tgz"
+      sha256 "8a4023f7d3f8fe99977af06c5f5ddd2ef7bb0d510ca4ec2bf216e84b6cb62ec0"
     end
 
     on_intel do
-      url "https://github.com/josegonzalez/sshd-config/releases/download/v0.9.1/sshd-config_0.9.1_darwin_amd64.tgz"
-      sha256 "b9c07f9e5d708d195e04a22345e3e92b53ce89ab65be7e237d67b8cdc499d6ff"
+      url "https://github.com/josegonzalez/sshd-config/releases/download/v0.11.0/sshd-config_0.11.0_darwin_amd64.tgz"
+      sha256 "3aed692a1e9abddf0e5d7df8cd061b05110fee9b97db43eaed78586f767c251f"
     end
   end
 
